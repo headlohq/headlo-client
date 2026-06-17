@@ -1,0 +1,23 @@
+{
+  "name": "headlo-client",
+  "version": "1.0.0",
+  "description": "Headlo client examples — React, Angular, and Vanilla JS",
+  "type": "module",
+  "license": "Elastic-2.0",
+  "homepage": "https://www.headlo.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/headlohq/headlo-client"
+  },
+  "keywords": [
+    "headlo",
+    "prop",
+    "platform-reactive-observable-protocol",
+    "react",
+    "angular",
+    "vanilla",
+    "web-components",
+    "headlo-auth",
+    "headlo-react"
+  ]
+}
