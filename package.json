@@ -1,23 +1,24 @@
 {
   "name": "headlo-client",
-  "version": "1.0.0",
-  "description": "Headlo client examples — React, Angular, and Vanilla JS",
-  "type": "module",
+  "version": "1.1.0",
   "license": "Elastic-2.0",
   "homepage": "https://www.headlo.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/headlohq/headlo-client"
   },
-  "keywords": [
-    "headlo",
-    "prop",
-    "platform-reactive-observable-protocol",
-    "react",
-    "angular",
-    "vanilla",
-    "web-components",
-    "headlo-auth",
-    "headlo-react"
-  ]
+  "description": "Headlo vanilla JS example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":     "vite",
+    "build":   "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "headlo": "file:../headlo-sdk"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
 }
